@@ -1,6 +1,6 @@
 import Timer from "./timer";
-import InboxList from "./InboxList";
-import EmailView from "./EmailView";
+import Inbox from "./inbox"; 
+import Email from "./email";
 
 // The playing screen: header with the timer and Finish button, then the inbox.
 function Level({ level, reports, selectedId, onSelect, onReport, onUnreport, onFinish }) {
@@ -19,14 +19,14 @@ function Level({ level, reports, selectedId, onSelect, onReport, onUnreport, onF
       </header>
 
       <div className="app-body">
-        <InboxList
+        <Inbox
           emails={level.emails}
           reports={reports}
           selectedId={selectedId}
           onSelect={onSelect}
           onUnreport={onUnreport}
         />
-        <EmailView
+        <Email
           email={selectedEmail}
           reportedReason={reports[selectedEmail.id]}
           onReport={onReport}
