@@ -1,0 +1,54 @@
+[
+    {
+      "id": 1,
+      "sender": "Student Finance <refunds@studentfinance-payments.example>",
+      "subject": "You are owed a refund of £312.40",
+      "body": "We have overpaid your account. Confirm your bank details today to receive your refund.",
+      "links": [{ "text": "Claim my refund", "realUrl": "http://claim.example.com/refund" }],
+      "isScam": true,
+      "correctReason": "It asks for personal details or money",
+      "difficulty": "medium",
+      "summary": "Real finance bodies don't ask you to confirm bank details through an emailed link.",
+      "consequence": "Your bank details would be used to take money from your account.",
+      "safeReply": ""
+    },
+    {
+      "id": 2,
+      "sender": "Campus Library <library@campus-library.example>",
+      "subject": "Your book is due back on Friday",
+      "body": "A friendly reminder that your loan is due on Friday. You can renew it in your library account.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "medium",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It's a routine reminder with no link and no request for details."
+    },
+    {
+      "id": 3,
+      "sender": "Alex Morgan <alex.morgan@mail-example.net>",
+      "subject": "Can you lend me £50?",
+      "body": "Hey, I'm stuck abroad and my card's been blocked. Can you send £50 to this account? I'll pay you back tomorrow.",
+      "links": [],
+      "isScam": true,
+      "correctReason": "It pressures me to act fast",
+      "difficulty": "medium",
+      "summary": "A friend's account may have been hacked. Check by calling them on a number you already have.",
+      "consequence": "You would send money to a scammer, and it is very hard to get back.",
+      "safeReply": ""
+    },
+    {
+      "id": 4,
+      "sender": "Halls Office <halls@campus-housing.example>",
+      "subject": "Maintenance visit on Tuesday",
+      "body": "A maintenance engineer will visit your building on Tuesday morning to check the heating.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "medium",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It gives information only and asks for nothing."
+    }
+  ]

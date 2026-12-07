@@ -1,0 +1,54 @@
+[
+    {
+      "id": 1,
+      "sender": "Careers Team <careers@graduate-roles.example>",
+      "subject": "Interview confirmed: please send ID",
+      "body": "Thanks for applying. To confirm your interview, reply with a photo of your passport and your national insurance number.",
+      "links": [],
+      "isScam": true,
+      "correctReason": "It asks for personal details or money",
+      "difficulty": "hard",
+      "summary": "Real employers don't ask for ID documents before an interview.",
+      "consequence": "Your identity could be used to apply for credit in your name.",
+      "safeReply": ""
+    },
+    {
+      "id": 2,
+      "sender": "Priya Shah <priya.shah@brightside-office.example>",
+      "subject": "Invoice 4471 for approval",
+      "body": "Hi, please find invoice 4471 attached for approval. It's the usual supplier, same amount as last month.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "hard",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It matches a normal process, and the details are consistent. If unsure, confirm with the sender by phone."
+    },
+    {
+      "id": 3,
+      "sender": "Accounts <accounts@brightside-offlce.example>",
+      "subject": "Updated bank details for supplier",
+      "body": "Please use our new bank details for the next payment. The old account is being closed.",
+      "links": [],
+      "isScam": true,
+      "correctReason": "The sender address looks wrong",
+      "difficulty": "hard",
+      "summary": "The domain has 'offlce' instead of 'office'. Changed bank details should always be checked by phone.",
+      "consequence": "The payment would go to a scammer's account.",
+      "safeReply": ""
+    },
+    {
+      "id": 4,
+      "sender": "Streamly <no-reply@streamly.example>",
+      "subject": "Your receipt for this month",
+      "body": "Thanks for being a subscriber. Your monthly receipt is available in your account settings.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "hard",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It has no link and tells you to use your account settings."
+    }
+  ]

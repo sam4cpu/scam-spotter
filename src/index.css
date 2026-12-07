@@ -1,0 +1,88 @@
+/* Phase 1: plain two-pane layout. Outlook styling comes in a later phase. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1f1f1f;
+  background: #fff;
+}
+
+button, select { font: inherit; padding: 6px 10px; cursor: pointer; }
+:focus-visible { outline: 3px solid #0f6cbd; outline-offset: 2px; }
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid #d0d0d0;
+}
+.app-header h1 { margin: 0; font-size: 1.1rem; }
+
+.app-body { display: grid; grid-template-columns: 320px 1fr; min-height: calc(100vh - 54px); }
+
+.inbox-list { list-style: none; margin: 0; padding: 0; border-right: 1px solid #d0d0d0; }
+.inbox-row { display: flex; align-items: stretch; border-bottom: 1px solid #ececec; }
+.inbox-row.selected { background: #e6f0fa; }
+.inbox-row.reported { background: #fff4d6; }
+.inbox-row.reported.selected { background: #ffe9a8; }
+
+.inbox-row-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 10px 12px;
+}
+.inbox-sender { font-weight: 600; }
+.inbox-subject { color: #444; }
+
+.flag-button { border: 0; background: transparent; white-space: nowrap; }
+
+.email-view { padding: 16px 24px; }
+.email-header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.email-header h2 { margin: 0 0 4px; }
+.email-from { margin: 0; color: #555; }
+.report-area { text-align: right; }
+.report-status { margin: 0 0 6px; font-weight: 600; }
+.email-body { max-width: 65ch; line-height: 1.5; }
+
+.fake-link {
+  display: inline-block;
+  margin-right: 12px;
+  color: #0f6cbd;
+  text-decoration: underline;
+  cursor: not-allowed; /* links cannot be opened */
+}
+
+.results { max-width: 700px; margin: 0 auto; padding: 24px; }
+.score { font-size: 1.5rem; font-weight: 700; }
+.results-list { padding-left: 18px; }
+.results-list li { margin-bottom: 14px; line-height: 1.4; }
+
+@media (max-width: 700px) {
+  .app-body { grid-template-columns: 1fr; }
+  .inbox-list { border-right: 0; border-bottom: 1px solid #d0d0d0; }
+}
+
+.score-message { font-size: 1.1rem; margin-top: 0; }
+
+/* Phase 3: screens, timer and buttons */
+.screen { max-width: 640px; margin: 0 auto; padding: 24px; line-height: 1.5; }
+.button-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.level-list { list-style: none; padding: 0; }
+.level-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ececec;
+}
+.timer { font-variant-numeric: tabular-nums; font-weight: 600; }
+.time-up { font-weight: 600; }

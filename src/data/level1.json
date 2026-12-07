@@ -1,0 +1,54 @@
+[
+    {
+      "id": 1,
+      "sender": "IT Support <helpdesk@examp1e-support.com>",
+      "subject": "Your password expires today",
+      "body": "Your password will expire in 2 hours. Use the link below to keep your account active.",
+      "links": [{ "text": "Keep my account", "realUrl": "http://login.example.com/verify" }],
+      "isScam": true,
+      "correctReason": "The sender address looks wrong",
+      "difficulty": "easy",
+      "summary": "The sender domain uses a number 1 instead of the letter l, and the link goes somewhere else.",
+      "consequence": "Your login details would be stolen and used to access your accounts.",
+      "safeReply": ""
+    },
+    {
+      "id": 2,
+      "sender": "Northgate Bank <statements@northgate-bank.example>",
+      "subject": "Your monthly statement is ready",
+      "body": "Your statement for this month is now available. Log in to your usual banking app to view it.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "easy",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It has no link and doesn't ask for any details. It tells you to use your usual app."
+    },
+    {
+      "id": 3,
+      "sender": "Parcel Team <delivery@fast-parcels.example>",
+      "subject": "Pay £1.50 to release your parcel",
+      "body": "We tried to deliver your parcel. Pay a small fee now or it will be returned to the sender.",
+      "links": [{ "text": "Pay now", "realUrl": "http://pay.example.com/parcel" }],
+      "isScam": true,
+      "correctReason": "It pressures me to act fast",
+      "difficulty": "easy",
+      "summary": "A small fee with a deadline is a common scam pattern. It rushes you into entering card details.",
+      "consequence": "Your card details would be stolen and used for further payments.",
+      "safeReply": ""
+    },
+    {
+      "id": 4,
+      "sender": "Maya Patel <maya.patel@brightside-office.example>",
+      "subject": "Team meeting moved to Thursday",
+      "body": "Hi all, this week's meeting is moved to Thursday at 2pm. Same room as usual. See you there.",
+      "links": [],
+      "isScam": false,
+      "correctReason": "",
+      "difficulty": "easy",
+      "summary": "",
+      "consequence": "",
+      "safeReply": "This was genuine. It's a routine message with no link, no attachment and no request for details or money."
+    }
+  ]
