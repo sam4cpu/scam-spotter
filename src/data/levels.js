@@ -7,7 +7,7 @@ import level3 from "./level3.json";
 export const LEVELS = [
   {
     id: 1,
-    title: "Level 1",
+    title: "Easy",
     difficulty: "Easy",
     duration: 240,
     tips: [
@@ -19,7 +19,7 @@ export const LEVELS = [
   },
   {
     id: 2,
-    title: "Level 2",
+    title: "Medium",
     difficulty: "Medium",
     duration: 240,
     tips: [
@@ -31,7 +31,7 @@ export const LEVELS = [
   },
   {
     id: 3,
-    title: "Level 3",
+    title: "Hard",
     difficulty: "Hard",
     duration: 240,
     tips: [

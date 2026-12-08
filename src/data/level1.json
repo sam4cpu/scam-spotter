@@ -1,54 +1,157 @@
 [
-    {
-      "id": 1,
-      "sender": "IT Support <helpdesk@examp1e-support.com>",
-      "subject": "Your password expires today",
-      "body": "Your password will expire in 2 hours. Use the link below to keep your account active.",
-      "links": [{ "text": "Keep my account", "realUrl": "http://login.example.com/verify" }],
-      "isScam": true,
-      "correctReason": "The sender address looks wrong",
-      "difficulty": "easy",
-      "summary": "The sender domain uses a number 1 instead of the letter l, and the link goes somewhere else.",
-      "consequence": "Your login details would be stolen and used to access your accounts.",
-      "safeReply": ""
-    },
-    {
-      "id": 2,
-      "sender": "Northgate Bank <statements@northgate-bank.example>",
-      "subject": "Your monthly statement is ready",
-      "body": "Your statement for this month is now available. Log in to your usual banking app to view it.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "easy",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It has no link and doesn't ask for any details. It tells you to use your usual app."
-    },
-    {
-      "id": 3,
-      "sender": "Parcel Team <delivery@fast-parcels.example>",
-      "subject": "Pay £1.50 to release your parcel",
-      "body": "We tried to deliver your parcel. Pay a small fee now or it will be returned to the sender.",
-      "links": [{ "text": "Pay now", "realUrl": "http://pay.example.com/parcel" }],
-      "isScam": true,
-      "correctReason": "It pressures me to act fast",
-      "difficulty": "easy",
-      "summary": "A small fee with a deadline is a common scam pattern. It rushes you into entering card details.",
-      "consequence": "Your card details would be stolen and used for further payments.",
-      "safeReply": ""
-    },
-    {
-      "id": 4,
-      "sender": "Maya Patel <maya.patel@brightside-office.example>",
-      "subject": "Team meeting moved to Thursday",
-      "body": "Hi all, this week's meeting is moved to Thursday at 2pm. Same room as usual. See you there.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "easy",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It's a routine message with no link, no attachment and no request for details or money."
-    }
-  ]
+  {
+    "id": 1,
+    "sender": "Maya Patel <maya.patel@brightside-office.example>",
+    "subject": "Team meeting moved to Thursday",
+    "body": "Hi all,\n\nThis week’s team meeting has moved to Thursday at 2pm. Same room as usual.\n\nSee you there,\nMaya",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "easy",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It comes from a colleague at the usual company address, it’s a routine message, and it has no links, attachments or requests for money or details."
+  },
+  {
+    "id": 2,
+    "sender": "IT Support <helpdesk@examp1e-support.example>",
+    "subject": "Your password expires today",
+    "body": "Dear User,\n\nYour password will expire in 2 hours. To keep your account active, click the link below and enter your current password.\n\nIT Support Team",
+    "links": [
+      {
+        "text": "Keep my account",
+        "realUrl": "http://login-verify.example/account"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "The sender address looks wrong",
+    "difficulty": "easy",
+    "summary": "The sender’s address uses a number 1 in place of the letter l, and the email greets you as “User” instead of by name. Real IT teams don’t ask for your current password.",
+    "consequence": "Your login details would be stolen and used to get into your email and other accounts.",
+    "safeReply": ""
+  },
+  {
+    "id": 3,
+    "sender": "Prize Team <winner@big-prize-draw.example>",
+    "subject": "CONGRATULATIONS!!! You have won £5,000",
+    "body": "Dear Winner,\n\nYou have been selected as the lucky winner of our monthly prize draw. You have won £5,000!\n\nClick the button below to claim your prize today.\n\nCongratulations!!!",
+    "links": [
+      {
+        "text": "Claim my prize",
+        "realUrl": "http://claim-prize-now.example/winner"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "It sounds too good to be true",
+    "difficulty": "easy",
+    "summary": "You can’t win a draw you never entered. Surprise prizes are a classic way to get you to click, and the greeting “Dear Winner” shows they don’t know who you are.",
+    "consequence": "You would be taken to a fake page that collects your bank or card details.",
+    "safeReply": ""
+  },
+  {
+    "id": 4,
+    "sender": "Parcel Team <delivery@fast-parcels.example>",
+    "subject": "Pay £1.50 to release your parcel",
+    "body": "Dear Customer,\n\nWe tried to deliver your parcel today but nobody was home. Pay a £1.50 fee now or your parcel will be returned to the sender within 24 hours.",
+    "links": [
+      {
+        "text": "Pay now",
+        "realUrl": "http://pay-redelivery.example/parcel"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "It pressures me to act fast",
+    "difficulty": "easy",
+    "summary": "A small fee with a tight deadline is a common pattern. It rushes you into entering card details before you think. There’s no tracking number or company name either.",
+    "consequence": "Your card details would be stolen and used for much bigger payments.",
+    "safeReply": ""
+  },
+  {
+    "id": 5,
+    "sender": "Northgate Bank <statements@northgate-bank.example>",
+    "subject": "Your monthly statement is ready",
+    "body": "Hi Jordan,\n\nYour statement for October is now available. Please log in to your usual Northgate Bank app to view it.\n\nWe will never ask for your password or PIN in an email.\n\nNorthgate Bank",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "easy",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It addresses you by name, comes from the bank’s real address, has no links, and tells you to use your usual app."
+  },
+  {
+    "id": 6,
+    "sender": "Henry Walsh <h.walsh.legal@webmail.example>",
+    "subject": "Unclaimed estate: £2.3 million",
+    "body": "Dear Friend,\n\nI am a solicitor handling the estate of a distant relative of yours who died without a will. The estate is worth £2.3 million and you are the closest living relative.\n\nTo release the funds, please send a processing fee of £450 and a copy of your passport.\n\nHenry Walsh\nEstate Solicitor",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It asks for personal details or money",
+    "difficulty": "easy",
+    "summary": "A stranger offering a huge inheritance and asking for a fee and your ID is an advance-fee scam. Real solicitors don’t ask for money before releasing an estate, and they don’t use free webmail addresses.",
+    "consequence": "You would lose the fee, and your passport details could be used for identity fraud.",
+    "safeReply": ""
+  },
+  {
+    "id": 7,
+    "sender": "Oakfield Dental <reception@oakfield-dental.example>",
+    "subject": "Appointment reminder: Tuesday 9:30am",
+    "body": "Hi Jordan,\n\nThis is a reminder of your check-up on Tuesday at 9:30am. If you need to change it, please call us on 0161 496 0123.\n\nOakfield Dental Reception",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "easy",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It’s a routine reminder with your name, no link and no request for payment or details. The only action is to call if you need to change the appointment."
+  },
+  {
+    "id": 8,
+    "sender": "Accounts <accounts@invoice-center.example>",
+    "subject": "Invoice 88213 attached",
+    "body": "Hello,\n\nPlease find your invoice attached. Open the attachment for payment details.\n\n[Attachment: Invoice_88213.zip]",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It has an unexpected attachment",
+    "difficulty": "easy",
+    "summary": "You weren’t expecting an invoice, there’s no company name, and zip files are a common way to send harmful software.",
+    "consequence": "Opening the file could install software that steals your passwords or locks your files.",
+    "safeReply": ""
+  },
+  {
+    "id": 9,
+    "sender": "Webmail Admin <admin@webmail-support.example>",
+    "subject": "Your mailbox is full",
+    "body": "Dear User,\n\nYour mailbox has reached its limit and you will stop receiving emails. Click below to increase your storage.",
+    "links": [
+      {
+        "text": "Increase storage",
+        "realUrl": "http://mailbox-upgrade.example/login"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "The link looks suspicious",
+    "difficulty": "easy",
+    "summary": "The link goes to an unrelated website, not your email provider’s. A genuine storage warning would tell you to open your own account directly.",
+    "consequence": "You would be taken to a fake login page that captures your email password.",
+    "safeReply": ""
+  },
+  {
+    "id": 10,
+    "sender": "Greenleaf Books <orders@greenleaf-books.example>",
+    "subject": "Your order has shipped",
+    "body": "Hi Jordan,\n\nGood news, your order #20418 has shipped and should arrive in 2 to 3 working days. You can follow it using the link below.\n\nThanks for shopping with Greenleaf Books.",
+    "links": [
+      {
+        "text": "Track my order",
+        "realUrl": "https://www.greenleaf-books.example/track"
+      }
+    ],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "easy",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. The link goes to the same website as the sender’s address, nothing is asked for in return, and it matches an order you’d placed."
+  }
+]

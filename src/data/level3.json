@@ -1,54 +1,142 @@
 [
-    {
-      "id": 1,
-      "sender": "Careers Team <careers@graduate-roles.example>",
-      "subject": "Interview confirmed: please send ID",
-      "body": "Thanks for applying. To confirm your interview, reply with a photo of your passport and your national insurance number.",
-      "links": [],
-      "isScam": true,
-      "correctReason": "It asks for personal details or money",
-      "difficulty": "hard",
-      "summary": "Real employers don't ask for ID documents before an interview.",
-      "consequence": "Your identity could be used to apply for credit in your name.",
-      "safeReply": ""
-    },
-    {
-      "id": 2,
-      "sender": "Priya Shah <priya.shah@brightside-office.example>",
-      "subject": "Invoice 4471 for approval",
-      "body": "Hi, please find invoice 4471 attached for approval. It's the usual supplier, same amount as last month.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "hard",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It matches a normal process, and the details are consistent. If unsure, confirm with the sender by phone."
-    },
-    {
-      "id": 3,
-      "sender": "Accounts <accounts@brightside-offlce.example>",
-      "subject": "Updated bank details for supplier",
-      "body": "Please use our new bank details for the next payment. The old account is being closed.",
-      "links": [],
-      "isScam": true,
-      "correctReason": "The sender address looks wrong",
-      "difficulty": "hard",
-      "summary": "The domain has 'offlce' instead of 'office'. Changed bank details should always be checked by phone.",
-      "consequence": "The payment would go to a scammer's account.",
-      "safeReply": ""
-    },
-    {
-      "id": 4,
-      "sender": "Streamly <no-reply@streamly.example>",
-      "subject": "Your receipt for this month",
-      "body": "Thanks for being a subscriber. Your monthly receipt is available in your account settings.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "hard",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It has no link and tells you to use your account settings."
-    }
-  ]
+  {
+    "id": 1,
+    "sender": "IT Helpdesk <helpdesk@brightside-office.example>",
+    "subject": "Password change required by Friday",
+    "body": "Hi Jordan,\n\nAs part of our quarterly security policy, all staff need to change their password by Friday. Please do this through the company intranet, under Settings, then Account.\n\nWe won’t send you a link for this, and we’ll never ask for your current password by email.\n\nIT Helpdesk",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "hard",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It has a deadline, but it comes from the company’s real address, contains no link, and tells you to go to the intranet yourself. If you’re unsure, check with IT using a number you already have."
+  },
+  {
+    "id": 2,
+    "sender": "Marcus Webb <marcus.webb@brightside-office.example>",
+    "subject": "Quick favour",
+    "body": "Hi Jordan,\n\nAre you at your desk? I’m in meetings all afternoon and can’t take calls. I need to buy gift cards for a client and my card isn’t working. Could you get 4 × £50 gift cards and send me the codes? I’ll reimburse you first thing tomorrow.\n\nMarcus",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It asks for personal details or money",
+    "difficulty": "hard",
+    "summary": "Even though it comes from a colleague’s real address, an unusual request for gift cards is a classic sign of a hacked or impersonated account. Check by calling Marcus on a number you already have.",
+    "consequence": "You would lose the money, and gift card codes can’t be traced or refunded once they’re used.",
+    "safeReply": ""
+  },
+  {
+    "id": 3,
+    "sender": "Northgate Bank <alerts@northgate-bank.example>",
+    "subject": "A new payment has been set up",
+    "body": "Hi Jordan,\n\nA payment of £450.00 to J. Smith was set up on your account today. If you set this up, you don’t need to do anything.\n\nIf you didn’t, call the number on the back of your card straight away. Please don’t reply to this email.\n\nNorthgate Bank",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "hard",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It can feel alarming, but it comes from the bank’s real address, contains no link, and tells you to use the number on your card, not one in the email."
+  },
+  {
+    "id": 4,
+    "sender": "Accounts <accounts@northwlnd-supplies.example>",
+    "subject": "Updated bank details for Northwind Supplies",
+    "body": "Hi Jordan,\n\nWe’ve changed banks, so please use the new details below for the next payment. The old account is being closed.\n\nSort code 00-00-00\nAccount 00000000\n\nKind regards,\nAccounts Team",
+    "links": [],
+    "isScam": true,
+    "correctReason": "The sender address looks wrong",
+    "difficulty": "hard",
+    "summary": "The sender’s address is northwlnd-supplies.example, with an ‘l’ in place of the ‘i’. Changed bank details should always be checked by phone, using a number you already have, before you pay.",
+    "consequence": "The payment would go to a criminal’s account and would be very hard to recover.",
+    "safeReply": ""
+  },
+  {
+    "id": 5,
+    "sender": "CloudBox <no-reply@cloudbox.example>",
+    "subject": "Priya Shah shared “Salary review.xlsx” with you",
+    "body": "Hi Jordan,\n\nPriya Shah has shared a file with you.\n\nSalary review.xlsx\n\nOpen it in CloudBox to view and comment.",
+    "links": [
+      {
+        "text": "Open in CloudBox",
+        "realUrl": "https://files-cloudbox.example/s/8xk2"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "The link looks suspicious",
+    "difficulty": "hard",
+    "summary": "The email looks like a normal file-sharing notice, but the link goes to files-cloudbox.example instead of CloudBox’s own website. A file you weren’t expecting, named to make you curious, is a common lure.",
+    "consequence": "You would be taken to a fake sign-in page that steals your CloudBox password, giving criminals access to your files.",
+    "safeReply": ""
+  },
+  {
+    "id": 6,
+    "sender": "Streamly <accounts@streamly.example>",
+    "subject": "Changes to your price from January",
+    "body": "Hi Jordan,\n\nFrom 1 January, your monthly price will change from £9.99 to £10.99. You don’t need to do anything. You can review or change your plan in your account settings at any time.\n\nThe Streamly Team",
+    "links": [
+      {
+        "text": "Manage my plan",
+        "realUrl": "https://www.streamly.example/account"
+      }
+    ],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "hard",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It comes from Streamly’s real address, the link goes to Streamly’s own website, and it asks for nothing. A price change notice is normal, and you can check it by logging in yourself."
+  },
+  {
+    "id": 7,
+    "sender": "Careers Team <careers@hirewell-careers.example>",
+    "subject": "Next step: pre-employment checks",
+    "body": "Hi Jordan,\n\nThank you for applying for the Graduate Analyst role. Before we can arrange your interview, we need to complete your pre-employment checks. Please reply with a photo of your passport and your National Insurance number.\n\nKind regards,\nHirewell Careers",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It asks for personal details or money",
+    "difficulty": "hard",
+    "summary": "Real employers don’t ask for ID documents and your National Insurance number before an interview. The email also doesn’t say which company the role is with.",
+    "consequence": "Your identity details could be used to apply for credit or benefits in your name.",
+    "safeReply": ""
+  },
+  {
+    "id": 8,
+    "sender": "Streamly Billing <billing@streamly-payments.example>",
+    "subject": "Your payment of £89.99 has been processed",
+    "body": "Hi Jordan,\n\nThank you for your payment of £89.99 for Streamly Premium Annual. If you did not authorise this, call our billing team within 24 hours on 0161 496 0999 to cancel and receive a refund.\n\nOrder reference: SM-77412",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It pressures me to act fast",
+    "difficulty": "hard",
+    "summary": "You never bought this, and the only action is to ring a number in the email. Criminals want you to call so they can talk you into handing over details. The sender’s domain also isn’t Streamly’s.",
+    "consequence": "On the call you could be talked into sharing banking details or letting a stranger control your computer.",
+    "safeReply": ""
+  },
+  {
+    "id": 9,
+    "sender": "Priya Shah <priya.shah@brightside-office.example>",
+    "subject": "Invoice 4471 for approval",
+    "body": "Hi Jordan,\n\nPlease can you approve invoice 4471 from Northwind Supplies? It’s the usual order, same amount as last month (£1,240.00). It’s attached for reference.\n\n[Attachment: Invoice_4471.pdf]\n\nThanks,\nPriya",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "hard",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It comes from a colleague’s real address, matches a normal process and an amount you’d expect, and doesn’t ask you to change any payment details. If you’re ever unsure, check with the sender by phone."
+  },
+  {
+    "id": 10,
+    "sender": "Payments <remittance@harbourline-logistics.example>",
+    "subject": "Remittance advice for invoice HL-2093",
+    "body": "Hi Jordan,\n\nPlease find the remittance advice for invoice HL-2093, paid today. Open the attached file to view the payment breakdown.\n\n[Attachment: Remittance_HL-2093.html]\n\nHarbourline Logistics, Accounts",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It has an unexpected attachment",
+    "difficulty": "hard",
+    "summary": "Everything looks routine, but a remittance advice sent as an HTML file is a red flag, because real ones are usually PDFs or in a portal. Opening an HTML file can show a fake sign-in page.",
+    "consequence": "A fake sign-in page could capture your work email password, giving criminals access to company data.",
+    "safeReply": ""
+  }
+]

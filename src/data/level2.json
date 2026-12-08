@@ -1,54 +1,167 @@
 [
-    {
-      "id": 1,
-      "sender": "Student Finance <refunds@studentfinance-payments.example>",
-      "subject": "You are owed a refund of £312.40",
-      "body": "We have overpaid your account. Confirm your bank details today to receive your refund.",
-      "links": [{ "text": "Claim my refund", "realUrl": "http://claim.example.com/refund" }],
-      "isScam": true,
-      "correctReason": "It asks for personal details or money",
-      "difficulty": "medium",
-      "summary": "Real finance bodies don't ask you to confirm bank details through an emailed link.",
-      "consequence": "Your bank details would be used to take money from your account.",
-      "safeReply": ""
-    },
-    {
-      "id": 2,
-      "sender": "Campus Library <library@campus-library.example>",
-      "subject": "Your book is due back on Friday",
-      "body": "A friendly reminder that your loan is due on Friday. You can renew it in your library account.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "medium",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It's a routine reminder with no link and no request for details."
-    },
-    {
-      "id": 3,
-      "sender": "Alex Morgan <alex.morgan@mail-example.net>",
-      "subject": "Can you lend me £50?",
-      "body": "Hey, I'm stuck abroad and my card's been blocked. Can you send £50 to this account? I'll pay you back tomorrow.",
-      "links": [],
-      "isScam": true,
-      "correctReason": "It pressures me to act fast",
-      "difficulty": "medium",
-      "summary": "A friend's account may have been hacked. Check by calling them on a number you already have.",
-      "consequence": "You would send money to a scammer, and it is very hard to get back.",
-      "safeReply": ""
-    },
-    {
-      "id": 4,
-      "sender": "Halls Office <halls@campus-housing.example>",
-      "subject": "Maintenance visit on Tuesday",
-      "body": "A maintenance engineer will visit your building on Tuesday morning to check the heating.",
-      "links": [],
-      "isScam": false,
-      "correctReason": "",
-      "difficulty": "medium",
-      "summary": "",
-      "consequence": "",
-      "safeReply": "This was genuine. It gives information only and asks for nothing."
-    }
-  ]
+  {
+    "id": 1,
+    "sender": "Streamly <billing@streamly.example>",
+    "subject": "Your receipt for November",
+    "body": "Hi Jordan,\n\nThanks for being a Streamly member. Your receipt for November (£9.99) is available in your account settings.\n\nThe Streamly Team",
+    "links": [],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "medium",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It comes from Streamly’s own address, shows an amount you’d expect, and tells you to check your account settings instead of using a link."
+  },
+  {
+    "id": 2,
+    "sender": "Northgate Bank <noreply@northgate-banking.example>",
+    "subject": "Unusual sign-in attempt on your account",
+    "body": "Hi Jordan,\n\nWe noticed a sign-in attempt from a new device. If this was not you, please confirm your details so we can secure your account.",
+    "links": [
+      {
+        "text": "Secure my account",
+        "realUrl": "https://northgate-banking.example/secure"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "The sender address looks wrong",
+    "difficulty": "medium",
+    "summary": "The email looks like it’s from Northgate Bank, but the address is northgate-banking.example, not northgate-bank.example. One extra word is enough to make a convincing copy.",
+    "consequence": "You would enter your banking details on a fake page, and criminals could empty your account.",
+    "safeReply": ""
+  },
+  {
+    "id": 3,
+    "sender": "Parcelio <updates@parcelio.example>",
+    "subject": "Your parcel is out for delivery today",
+    "body": "Hi Jordan,\n\nYour parcel is out for delivery today between 10am and 2pm. You can follow the driver using the link below. There’s nothing to pay.\n\nParcelio",
+    "links": [
+      {
+        "text": "Track my parcel",
+        "realUrl": "https://www.parcelio.example/track"
+      }
+    ],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "medium",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. The link goes to the same website as the sender’s address, nothing is asked for in return, and you were expecting a parcel."
+  },
+  {
+    "id": 4,
+    "sender": "Streamly <billing@streamly.example>",
+    "subject": "Your payment failed",
+    "body": "Hi Jordan,\n\nWe couldn’t take your latest payment, so your membership is on hold. Please update your payment details to keep watching.",
+    "links": [
+      {
+        "text": "Update payment details",
+        "realUrl": "https://streamly-account-verify.example/update"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "The link looks suspicious",
+    "difficulty": "medium",
+    "summary": "The sender looks right, but the link goes to streamly-account-verify.example, not Streamly’s real website. Always check where a link goes before you click.",
+    "consequence": "Your card details would be captured and used for fraudulent payments.",
+    "safeReply": ""
+  },
+  {
+    "id": 5,
+    "sender": "Alex Morgan <alex.morgan.1987@webmail.example>",
+    "subject": "Can you help me out?",
+    "body": "Hey Jordan,\n\nI’m stuck abroad and my card has been blocked. Could you send me £150 to the account below? I need it in the next hour or I’ll miss my flight home. I’ll pay you back tomorrow, promise!\n\nAlex\n\nSort code 00-00-00\nAccount 00000000",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It pressures me to act fast",
+    "difficulty": "medium",
+    "summary": "A friend’s account may have been hacked, or someone may be pretending to be them. The money request and the one-hour deadline are the giveaways. Check by calling them on a number you already have.",
+    "consequence": "You would send money to a criminal, and it’s very hard to get back.",
+    "safeReply": ""
+  },
+  {
+    "id": 6,
+    "sender": "Northgate Bank <noreply@northgate-bank.example>",
+    "subject": "Your new card is on its way",
+    "body": "Hi Jordan,\n\nYour new debit card has been sent and should arrive within 5 working days. When it arrives, activate it in your Northgate Bank app.\n\nYou can see the delivery status below. We’ll never ask for your PIN in an email.",
+    "links": [
+      {
+        "text": "Check delivery status",
+        "realUrl": "https://www.northgate-bank.example/cards"
+      }
+    ],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "medium",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. The address and the link both use northgate-bank.example, nothing is asked for, and it tells you to activate through the app."
+  },
+  {
+    "id": 7,
+    "sender": "National Tax Service <noreply@tax-service-refunds.example>",
+    "subject": "You have a tax refund waiting",
+    "body": "Hi Jordan,\n\nAfter reviewing your records, we found that you are owed a refund of £312.40. Use the link below to check your refund and receive payment.",
+    "links": [
+      {
+        "text": "Check my refund",
+        "realUrl": "https://tax-service-refunds.example/claim"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "It sounds too good to be true",
+    "difficulty": "medium",
+    "summary": "An unexpected refund is a classic lure. Genuine tax bodies don’t email links to claim money, and the sender’s address isn’t an official one.",
+    "consequence": "You would hand over your bank and identity details, which criminals could use to steal from you.",
+    "safeReply": ""
+  },
+  {
+    "id": 8,
+    "sender": "Parcelio <delivery@parcelio-redelivery.example>",
+    "subject": "Delivery failed: redelivery fee due",
+    "body": "Hi Jordan,\n\nWe couldn’t deliver your parcel because the address was incomplete. To rebook delivery, please pay a £1.99 redelivery fee.",
+    "links": [
+      {
+        "text": "Pay £1.99 and rebook",
+        "realUrl": "https://parcelio-redelivery.example/pay"
+      }
+    ],
+    "isScam": true,
+    "correctReason": "It asks for personal details or money",
+    "difficulty": "medium",
+    "summary": "Genuine couriers don’t charge a fee through an emailed link. Compare this with the real tracking email, which asks for nothing.",
+    "consequence": "Your card details would be stolen, and the small fee is only the start.",
+    "safeReply": ""
+  },
+  {
+    "id": 9,
+    "sender": "Voicemail <voicemail@connectly-mobile.example>",
+    "subject": "New voicemail message (0:42)",
+    "body": "Hi Jordan,\n\nYou have a new voicemail from 07700 900123. Open the attached file to listen.\n\n[Attachment: VoiceMsg_0412.html]",
+    "links": [],
+    "isScam": true,
+    "correctReason": "It has an unexpected attachment",
+    "difficulty": "medium",
+    "summary": "Voicemail alerts don’t arrive as an attached web page. An unexpected HTML attachment is a sign of a fake login page or harmful software.",
+    "consequence": "Opening it could show a fake sign-in page that steals your password, or install harmful software.",
+    "safeReply": ""
+  },
+  {
+    "id": 10,
+    "sender": "Clearwater Energy <accounts@clearwater-energy.example>",
+    "subject": "Time to submit your meter reading",
+    "body": "Hi Jordan,\n\nIt’s time to send us your latest meter reading so your bill is accurate. You can do this in your online account or by calling us on 0161 496 0456.\n\nClearwater Energy",
+    "links": [
+      {
+        "text": "Submit my reading",
+        "realUrl": "https://www.clearwater-energy.example/readings"
+      }
+    ],
+    "isScam": false,
+    "correctReason": "",
+    "difficulty": "medium",
+    "summary": "",
+    "consequence": "",
+    "safeReply": "This was genuine. It addresses you by name, the link matches the company’s real address, and it asks for a meter reading, not payment or personal details."
+  }
+]
