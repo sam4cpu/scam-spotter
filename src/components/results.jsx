@@ -2,9 +2,20 @@ import { scoreEmail, getMaxScore, getScoreMessage } from "../logic/scoring";
 import { getMissedScams } from "../logic/review";
 import SafetySteps from "./safetysteps";
 
-// Results screen: score, score message, an explanation for every email,
-// and what to do if you fell for a scam.
-function Results({ emails, reports, score, timedOut, isLastLevel, onPlayAgain, onBackToLevels, onNext }) {
+// Results screen: score, score message, whether the result was saved, an explanation
+// for every email, and what to do if you fell for a scam.
+function Results({
+  emails,
+  reports,
+  score,
+  timedOut,
+  isLastLevel,
+  saveMessage,
+  onRetrySave,
+  onPlayAgain,
+  onBackToLevels,
+  onNext,
+}) {
   const maxScore = getMaxScore(emails);
   const missedCount = getMissedScams(emails, reports).length;
 
@@ -16,6 +27,17 @@ function Results({ emails, reports, score, timedOut, isLastLevel, onPlayAgain, o
         Score: {score} out of {maxScore}
       </p>
       <p className="score-message">{getScoreMessage(score, maxScore)}</p>
+
+      {saveMessage && (
+        <p className="save-message" role="status">
+          {saveMessage}{" "}
+          {onRetrySave && (
+            <button type="button" onClick={onRetrySave}>
+              Try saving again
+            </button>
+          )}
+        </p>
+      )}
 
       <h2>Your emails</h2>
       <ul className="results-list">

@@ -86,3 +86,24 @@ button, select { font: inherit; padding: 6px 10px; cursor: pointer; }
 }
 .timer { font-variant-numeric: tabular-nums; font-weight: 600; }
 .time-up { font-weight: 600; }
+
+/* Phase 6: login, admin and print */
+.screen.wide { max-width: 1000px; }
+.panel { border: 1px solid #d0d0d0; border-radius: 6px; padding: 4px 16px 16px; margin: 16px 0; }
+.field { display: block; margin: 12px 0; font-weight: 600; }
+.field input { display: block; width: 100%; max-width: 360px; margin-top: 4px; padding: 8px; font: inherit; font-weight: 400; }
+.form-error { color: #a4262c; font-weight: 600; }
+.small { font-size: 0.9rem; color: #555; }
+.link-button { background: none; border: 0; padding: 0; color: #0f6cbd; text-decoration: underline; cursor: pointer; }
+.save-message { font-weight: 600; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.table-wrap { overflow-x: auto; }
+.results-table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+.results-table th, .results-table td { border: 1px solid #d0d0d0; padding: 8px 10px; text-align: left; }
+.results-table thead th { background: #f3f3f3; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+  .screen { max-width: none; padding: 0; }
+}
