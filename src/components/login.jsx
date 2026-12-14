@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { AppHeader } from "./chrome";
 
 // First screen: play as a guest, or join with an organisation code.
 function Login({ onlineAvailable, onGuest, onOrganisation, onAdmin }) {
@@ -20,66 +21,92 @@ function Login({ onlineAvailable, onGuest, onOrganisation, onAdmin }) {
   };
 
   return (
-    <main className="screen">
-      <h1>Scam Spotter</h1>
-      <p>Practise spotting scam emails. Choose how you want to play.</p>
+    <div className="page">
+      <AppHeader>
+        <span className="topbar-note">Scam awareness</span>
+      </AppHeader>
 
-      <section className="panel">
-        <h2>Play as a guest</h2>
-        <p>Play every level without entering any details. Your results aren’t saved.</p>
-        <button type="button" onClick={onGuest}>
-          Continue as guest
-        </button>
-      </section>
+      <main className="auth">
+        <div className="auth-intro">
+          <p className="eyebrow">Your inbox. Your instincts.</p>
+          <h1 className="display">Learn to spot a scam.</h1>
+          <p className="lede">Practise with everyday emails in a safe, pretend inbox.</p>
+        </div>
 
-      <section className="panel">
-        <h2>Join with an organisation code</h2>
-        {onlineAvailable ? (
-          <form onSubmit={submit}>
-            <label className="field">
-              Organisation code
-              <input
-                type="text"
-                value={code}
-                onChange={(e) => setCode(e.target.value)}
-                autoComplete="off"
-                required
-              />
-            </label>
-            <label className="field">
-              Your name or ID
-              <input
-                type="text"
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                autoComplete="off"
-                maxLength={60}
-                required
-              />
-            </label>
-            {error && (
-              <p className="form-error" role="alert">
-                {error}
-              </p>
-            )}
-            <button type="submit" disabled={busy}>
-              {busy ? "Checking…" : "Join"}
+        <section className="card auth-card" aria-labelledby="login-title">
+          <div className="role-tabs" role="group" aria-label="Sign in as">
+            <button type="button" className="role-tab is-active" aria-pressed="true">
+              User
             </button>
-          </form>
-        ) : (
-          <p>Organisation login isn’t available on this version.</p>
-        )}
-        <p className="small">Your results will be saved and your organisation’s admin can see them.</p>
-      </section>
+            <button
+              type="button"
+              className="role-tab"
+              aria-pressed="false"
+              onClick={onAdmin}
+              disabled={!onlineAvailable}
+            >
+              Admin
+              <small>{onlineAvailable ? "Admin access only" : "Not available on this version"}</small>
+            </button>
+          </div>
 
-      {onlineAvailable && (
-        <p>
-          <button type="button" className="link-button" onClick={onAdmin}>
-            Admin login
+          <h2 id="login-title" className="auth-title">
+            User login
+          </h2>
+          <p className="muted">Join with the code from your organisation, or practise as a guest.</p>
+
+          {onlineAvailable ? (
+            <form onSubmit={submit} className="form">
+              <label className="field">
+                <span className="field-label">Organisation code</span>
+                <input
+                  type="text"
+                  value={code}
+                  onChange={(e) => setCode(e.target.value)}
+                  autoComplete="off"
+                  required
+                />
+              </label>
+              <label className="field">
+                <span className="field-label">Your name or ID</span>
+                <input
+                  type="text"
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  autoComplete="off"
+                  maxLength={60}
+                  required
+                />
+              </label>
+              {error && (
+                <p className="form-error" role="alert">
+                  {error}
+                </p>
+              )}
+              <button type="submit" className="btn btn-primary btn-block" disabled={busy}>
+                {busy ? "Checking…" : "Join"}
+              </button>
+              <p className="small">Your results will be saved and your organisation’s admin can see them.</p>
+            </form>
+          ) : (
+            <p className="notice">Organisation login isn’t available on this version.</p>
+          )}
+
+          <div className="divider">
+            <span>or</span>
+          </div>
+
+          <button
+            type="button"
+            className={`btn btn-block ${onlineAvailable ? "btn-secondary" : "btn-primary"}`}
+            onClick={onGuest}
+          >
+            Continue as guest
           </button>
-        </p>
-      )}
-    </main>
+          <p className="small">Play every level without entering any details. Your results aren’t saved.</p>
+        </section>
+      </main>
+    </div>
   );
 }
 

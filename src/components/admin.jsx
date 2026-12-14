@@ -63,9 +63,11 @@ function Admin({ onExit }) {
 
   if (status === "checking") {
     return (
-      <main className="screen">
-        <p>Loading…</p>
-      </main>
+      <div className="page">
+        <main className="auth">
+          <p className="muted" role="status">Loading…</p>
+        </main>
+      </div>
     );
   }
 

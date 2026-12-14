@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { formatTime } from "../logic/formatTime";
+import { ClockIcon } from "./icons";
 
 // Counts down from the real clock, not from the number of ticks, so the time
 // stays correct even if the browser slows the timer in a background tab.
@@ -27,8 +28,11 @@ function Timer({ duration, onTimeUp }) {
   }, [duration]);
 
   return (
-    <div className="timer" role="timer" aria-live="off">
-      Time left: {formatTime(secondsLeft)}
+    <div className={"timer" + (secondsLeft <= 60 ? " timer-low" : "")} role="timer" aria-live="off">
+      <ClockIcon size={18} />
+      <span className="visually-hidden">Time left: </span>
+      <span className="timer-value">{formatTime(secondsLeft)}</span>
+      <span className="timer-label" aria-hidden="true">left</span>
     </div>
   );
 }
