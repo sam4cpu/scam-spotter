@@ -1,6 +1,9 @@
 # Scam Spotter
 
 Organisation code: 77B6A55C511B4331
+Admin Login: 
+Username: samuel.eshete@hotmail.com
+Password: scamspotter
 
 A browser-based phishing awareness game. Players work through three timed levels in an Outlook-style inbox, report the emails they think are scams (and say why), and learn from an explanation of every email afterwards. It is built for adults aged 18 to 65.
 
